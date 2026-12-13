@@ -6,7 +6,7 @@ intents.voice_states = True
 
 client = discord.Client(intents=intents)
 
-CHANNEL_ID = 1563358354624090144
+CHANNEL_ID = 語音ID
 
 @client.event
 async def on_ready():
