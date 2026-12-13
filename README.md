@@ -6,7 +6,7 @@
 環境需求
  * Python 3.8 以上版本
  * discord.py 套件（需包含語音相關相依套件，例如 PyNaCl）
-**安裝套件範例：**
+安裝套件範例：
 pip install -U discord.py PyNaCl
 設定方式
 在執行程式前，請先修改以下設定值：
